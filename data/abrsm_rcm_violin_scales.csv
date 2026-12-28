@@ -1,0 +1,203 @@
+board,grade_level,type,key,octaves,min_tempo_bpm,beat_unit,bowing,notes
+ABRSM,Initial Grade,scale,D major,1,54,quarter,"separate bows, even notes",approx. 50-60 BPM; 1st pos; E natural minor; memorized
+ABRSM,Initial Grade,scale,A major,1,54,quarter,"separate bows, even notes",approx. 50-60 BPM; 1st pos; E natural minor; memorized
+ABRSM,Initial Grade,scale,E minor,1,54,quarter,"separate bows, even notes",approx. 50-60 BPM; 1st pos; E natural minor; memorized
+ABRSM,Initial Grade,arpeggio,D major,1,50,quarter,"separate bows, even notes",approx. 50 BPM; verify exact Initial Grade items in booklet; memorized
+ABRSM,Initial Grade,arpeggio,A major,1,50,quarter,"separate bows, even notes",approx. 50 BPM; verify exact Initial Grade items in booklet; memorized
+ABRSM,Initial Grade,arpeggio,E minor,1,50,quarter,"separate bows, even notes",approx. 50 BPM; verify exact Initial Grade items in booklet; memorized
+ABRSM,Grade 1,scale,D major,1,60,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 56-66 BPM; E natural minor; memorized
+ABRSM,Grade 1,scale,A major,1,60,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 56-66 BPM; E natural minor; memorized
+ABRSM,Grade 1,scale,E minor,1,60,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 56-66 BPM; E natural minor; memorized
+ABRSM,Grade 1,scale,G major,2,60,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 56-66 BPM; 1st pos; memorized
+ABRSM,Grade 1,arpeggio,D major,1,54,quarter,"separate bows, even notes",approx. 50-60 BPM; memorized
+ABRSM,Grade 1,arpeggio,A major,1,54,quarter,"separate bows, even notes",approx. 50-60 BPM; memorized
+ABRSM,Grade 1,arpeggio,E minor,1,54,quarter,"separate bows, even notes",approx. 50-60 BPM; memorized
+ABRSM,Grade 1,arpeggio,G major,2,54,quarter,"separate bows, even notes",approx. 50-60 BPM; 1st pos; memorized
+ABRSM,Grade 2,scale,C major,1,66,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 60-72 BPM; natural/harmonic/melodic minor choice; memorized
+ABRSM,Grade 2,scale,F major,1,66,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 60-72 BPM; natural/harmonic/melodic minor choice; memorized
+ABRSM,Grade 2,scale,D minor,1,66,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 60-72 BPM; natural/harmonic/melodic minor choice; memorized
+ABRSM,Grade 2,scale,G minor,1,66,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 60-72 BPM; natural/harmonic/melodic minor choice; memorized
+ABRSM,Grade 2,scale,G major,2,66,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 60-72 BPM; representative keys; memorized
+ABRSM,Grade 2,scale,A major,2,66,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 60-72 BPM; representative keys; memorized
+ABRSM,Grade 2,scale,Bb major,2,66,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 60-72 BPM; representative keys; memorized
+ABRSM,Grade 2,scale,A minor,2,66,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 60-72 BPM; representative keys; memorized
+ABRSM,Grade 2,arpeggio,G major,2,60,quarter,"separate bows, even notes",approx. 56-66 BPM; 1-oct for shorter-range keys; memorized
+ABRSM,Grade 2,arpeggio,A major,2,60,quarter,"separate bows, even notes",approx. 56-66 BPM; 1-oct for shorter-range keys; memorized
+ABRSM,Grade 2,arpeggio,Bb major,2,60,quarter,"separate bows, even notes",approx. 56-66 BPM; 1-oct for shorter-range keys; memorized
+ABRSM,Grade 2,arpeggio,A minor,2,60,quarter,"separate bows, even notes",approx. 56-66 BPM; 1-oct for shorter-range keys; memorized
+ABRSM,Grade 3,scale,Ab major,2,72,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 66-80 BPM; shifting; harmonic or melodic minor; +1-oct chromatic
+ABRSM,Grade 3,scale,Bb major,2,72,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 66-80 BPM; shifting; harmonic or melodic minor; +1-oct chromatic
+ABRSM,Grade 3,scale,C major,2,72,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 66-80 BPM; shifting; harmonic or melodic minor; +1-oct chromatic
+ABRSM,Grade 3,scale,D major,2,72,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 66-80 BPM; shifting; harmonic or melodic minor; +1-oct chromatic
+ABRSM,Grade 3,scale,G minor,2,72,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 66-80 BPM; shifting; harmonic or melodic minor; +1-oct chromatic
+ABRSM,Grade 3,scale,A minor,2,72,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 66-80 BPM; shifting; harmonic or melodic minor; +1-oct chromatic
+ABRSM,Grade 3,scale,B minor,2,72,quarter,"separate bows or slurred 2 per bow, even notes or long tonic",approx. 66-80 BPM; shifting; harmonic or melodic minor; +1-oct chromatic
+ABRSM,Grade 3,arpeggio,Ab major,2,66,quarter,"separate bows, even notes",approx. 60-72 BPM; +dom 7th/broken chords per booklet
+ABRSM,Grade 3,arpeggio,Bb major,2,66,quarter,"separate bows, even notes",approx. 60-72 BPM; +dom 7th/broken chords per booklet
+ABRSM,Grade 3,arpeggio,C major,2,66,quarter,"separate bows, even notes",approx. 60-72 BPM; +dom 7th/broken chords per booklet
+ABRSM,Grade 3,arpeggio,D major,2,66,quarter,"separate bows, even notes",approx. 60-72 BPM; +dom 7th/broken chords per booklet
+ABRSM,Grade 3,arpeggio,G minor,2,66,quarter,"separate bows, even notes",approx. 60-72 BPM; +dom 7th/broken chords per booklet
+ABRSM,Grade 3,arpeggio,A minor,2,66,quarter,"separate bows, even notes",approx. 60-72 BPM; +dom 7th/broken chords per booklet
+ABRSM,Grade 3,arpeggio,B minor,2,66,quarter,"separate bows, even notes",approx. 60-72 BPM; +dom 7th/broken chords per booklet
+ABRSM,Grade 4,scale,Bb major,2,80,quarter,"separate bows or slurred 2 to 4 per bow, even notes or long tonic",approx. 76-88 BPM; harmonic or melodic minor; +chromatic
+ABRSM,Grade 4,scale,C major,2,80,quarter,"separate bows or slurred 2 to 4 per bow, even notes or long tonic",approx. 76-88 BPM; harmonic or melodic minor; +chromatic
+ABRSM,Grade 4,scale,D major,2,80,quarter,"separate bows or slurred 2 to 4 per bow, even notes or long tonic",approx. 76-88 BPM; harmonic or melodic minor; +chromatic
+ABRSM,Grade 4,scale,Eb major,2,80,quarter,"separate bows or slurred 2 to 4 per bow, even notes or long tonic",approx. 76-88 BPM; harmonic or melodic minor; +chromatic
+ABRSM,Grade 4,scale,E major,2,80,quarter,"separate bows or slurred 2 to 4 per bow, even notes or long tonic",approx. 76-88 BPM; harmonic or melodic minor; +chromatic
+ABRSM,Grade 4,scale,C minor,2,80,quarter,"separate bows or slurred 2 to 4 per bow, even notes or long tonic",approx. 76-88 BPM; harmonic or melodic minor; +chromatic
+ABRSM,Grade 4,scale,D minor,2,80,quarter,"separate bows or slurred 2 to 4 per bow, even notes or long tonic",approx. 76-88 BPM; harmonic or melodic minor; +chromatic
+ABRSM,Grade 4,scale,G minor,2,80,quarter,"separate bows or slurred 2 to 4 per bow, even notes or long tonic",approx. 76-88 BPM; harmonic or melodic minor; +chromatic
+ABRSM,Grade 4,scale,B minor,2,80,quarter,"separate bows or slurred 2 to 4 per bow, even notes or long tonic",approx. 76-88 BPM; harmonic or melodic minor; +chromatic
+ABRSM,Grade 4,arpeggio,Bb major,2,72,quarter,separate bows or slurred 3 per bow,approx. 68-80 BPM; +dom 7th per booklet
+ABRSM,Grade 4,arpeggio,C major,2,72,quarter,separate bows or slurred 3 per bow,approx. 68-80 BPM; +dom 7th per booklet
+ABRSM,Grade 4,arpeggio,D major,2,72,quarter,separate bows or slurred 3 per bow,approx. 68-80 BPM; +dom 7th per booklet
+ABRSM,Grade 4,arpeggio,Eb major,2,72,quarter,separate bows or slurred 3 per bow,approx. 68-80 BPM; +dom 7th per booklet
+ABRSM,Grade 4,arpeggio,E major,2,72,quarter,separate bows or slurred 3 per bow,approx. 68-80 BPM; +dom 7th per booklet
+ABRSM,Grade 4,arpeggio,C minor,2,72,quarter,separate bows or slurred 3 per bow,approx. 68-80 BPM; +dom 7th per booklet
+ABRSM,Grade 4,arpeggio,D minor,2,72,quarter,separate bows or slurred 3 per bow,approx. 68-80 BPM; +dom 7th per booklet
+ABRSM,Grade 4,arpeggio,G minor,2,72,quarter,separate bows or slurred 3 per bow,approx. 68-80 BPM; +dom 7th per booklet
+ABRSM,Grade 4,arpeggio,B minor,2,72,quarter,separate bows or slurred 3 per bow,approx. 68-80 BPM; +dom 7th per booklet
+ABRSM,Grade 5,scale,Db major,2,88,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 84-96 BPM; harmonic or melodic minor; +chromatic
+ABRSM,Grade 5,scale,Eb major,2,88,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 84-96 BPM; harmonic or melodic minor; +chromatic
+ABRSM,Grade 5,scale,F major,2,88,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 84-96 BPM; harmonic or melodic minor; +chromatic
+ABRSM,Grade 5,scale,B major,2,88,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 84-96 BPM; harmonic or melodic minor; +chromatic
+ABRSM,Grade 5,scale,C minor,2,88,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 84-96 BPM; harmonic or melodic minor; +chromatic
+ABRSM,Grade 5,scale,F# minor,2,88,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 84-96 BPM; harmonic or melodic minor; +chromatic
+ABRSM,Grade 5,scale,B minor,2,88,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 84-96 BPM; harmonic or melodic minor; +chromatic
+ABRSM,Grade 5,scale,G major,3,84,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 80-92 BPM; first 3-oct grade; harmonic or melodic minor
+ABRSM,Grade 5,scale,A major,3,84,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 80-92 BPM; first 3-oct grade; harmonic or melodic minor
+ABRSM,Grade 5,scale,G minor,3,84,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 80-92 BPM; first 3-oct grade; harmonic or melodic minor
+ABRSM,Grade 5,scale,A minor,3,84,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 80-92 BPM; first 3-oct grade; harmonic or melodic minor
+ABRSM,Grade 5,arpeggio,G major,3,76,quarter,separate bows or slurred 3 per bow,approx. 72-84 BPM; 2-oct for 2-oct keys; +dom/dim 7ths
+ABRSM,Grade 5,arpeggio,A major,3,76,quarter,separate bows or slurred 3 per bow,approx. 72-84 BPM; 2-oct for 2-oct keys; +dom/dim 7ths
+ABRSM,Grade 5,arpeggio,G minor,3,76,quarter,separate bows or slurred 3 per bow,approx. 72-84 BPM; 2-oct for 2-oct keys; +dom/dim 7ths
+ABRSM,Grade 5,arpeggio,A minor,3,76,quarter,separate bows or slurred 3 per bow,approx. 72-84 BPM; 2-oct for 2-oct keys; +dom/dim 7ths
+ABRSM,Grade 6,scale,C major,2,96,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 92-104 BPM; harmonic and melodic minor; check half-note pulse
+ABRSM,Grade 6,scale,Eb major,2,96,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 92-104 BPM; harmonic and melodic minor; check half-note pulse
+ABRSM,Grade 6,scale,F# major,2,96,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 92-104 BPM; harmonic and melodic minor; check half-note pulse
+ABRSM,Grade 6,scale,C minor,2,96,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 92-104 BPM; harmonic and melodic minor; check half-note pulse
+ABRSM,Grade 6,scale,Eb minor,2,96,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 92-104 BPM; harmonic and melodic minor; check half-note pulse
+ABRSM,Grade 6,scale,F# minor,2,96,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 92-104 BPM; harmonic and melodic minor; check half-note pulse
+ABRSM,Grade 6,scale,G major,3,96,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 92-104 BPM; harmonic and melodic minor; +chromatic
+ABRSM,Grade 6,scale,Bb major,3,96,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 92-104 BPM; harmonic and melodic minor; +chromatic
+ABRSM,Grade 6,scale,G minor,3,96,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 92-104 BPM; harmonic and melodic minor; +chromatic
+ABRSM,Grade 6,scale,Bb minor,3,96,quarter,"separate bows or slurred 2 beats per bow, even notes or long tonic",approx. 92-104 BPM; harmonic and melodic minor; +chromatic
+ABRSM,Grade 6,arpeggio,G major,3,84,quarter,separate bows or slurred 3 per bow,"approx. 80-92 BPM; 2-oct for C/Eb/F#; +2-oct dom 7ths (C, Eb, F)"
+ABRSM,Grade 6,arpeggio,Bb major,3,84,quarter,separate bows or slurred 3 per bow,"approx. 80-92 BPM; 2-oct for C/Eb/F#; +2-oct dom 7ths (C, Eb, F)"
+ABRSM,Grade 6,arpeggio,G minor,3,84,quarter,separate bows or slurred 3 per bow,"approx. 80-92 BPM; 2-oct for C/Eb/F#; +2-oct dom 7ths (C, Eb, F)"
+ABRSM,Grade 6,arpeggio,Bb minor,3,84,quarter,separate bows or slurred 3 per bow,"approx. 80-92 BPM; 2-oct for C/Eb/F#; +2-oct dom 7ths (C, Eb, F)"
+ABRSM,Grade 7,scale,F major,2,104,quarter,"separate bows or slurred 7 to 8 per bow, even notes or long tonic",approx. 100-112 BPM; harmonic and melodic minor; +chromatic/double stops
+ABRSM,Grade 7,scale,F# major,2,104,quarter,"separate bows or slurred 7 to 8 per bow, even notes or long tonic",approx. 100-112 BPM; harmonic and melodic minor; +chromatic/double stops
+ABRSM,Grade 7,scale,F minor,2,104,quarter,"separate bows or slurred 7 to 8 per bow, even notes or long tonic",approx. 100-112 BPM; harmonic and melodic minor; +chromatic/double stops
+ABRSM,Grade 7,scale,F# minor,2,104,quarter,"separate bows or slurred 7 to 8 per bow, even notes or long tonic",approx. 100-112 BPM; harmonic and melodic minor; +chromatic/double stops
+ABRSM,Grade 7,scale,A major,3,104,quarter,"separate bows or slurred 7 to 8 per bow, even notes or long tonic","approx. 100-112 BPM; harmonic and melodic minor; +3-oct dom 7ths (D, E)"
+ABRSM,Grade 7,scale,B major,3,104,quarter,"separate bows or slurred 7 to 8 per bow, even notes or long tonic","approx. 100-112 BPM; harmonic and melodic minor; +3-oct dom 7ths (D, E)"
+ABRSM,Grade 7,scale,D major,3,104,quarter,"separate bows or slurred 7 to 8 per bow, even notes or long tonic","approx. 100-112 BPM; harmonic and melodic minor; +3-oct dom 7ths (D, E)"
+ABRSM,Grade 7,scale,A minor,3,104,quarter,"separate bows or slurred 7 to 8 per bow, even notes or long tonic","approx. 100-112 BPM; harmonic and melodic minor; +3-oct dom 7ths (D, E)"
+ABRSM,Grade 7,scale,B minor,3,104,quarter,"separate bows or slurred 7 to 8 per bow, even notes or long tonic","approx. 100-112 BPM; harmonic and melodic minor; +3-oct dom 7ths (D, E)"
+ABRSM,Grade 7,scale,D minor,3,104,quarter,"separate bows or slurred 7 to 8 per bow, even notes or long tonic","approx. 100-112 BPM; harmonic and melodic minor; +3-oct dom 7ths (D, E)"
+ABRSM,Grade 7,arpeggio,A major,3,92,quarter,separate bows or slurred 3 per bow,approx. 88-100 BPM; 2-oct for F/F#
+ABRSM,Grade 7,arpeggio,B major,3,92,quarter,separate bows or slurred 3 per bow,approx. 88-100 BPM; 2-oct for F/F#
+ABRSM,Grade 7,arpeggio,D major,3,92,quarter,separate bows or slurred 3 per bow,approx. 88-100 BPM; 2-oct for F/F#
+ABRSM,Grade 7,arpeggio,A minor,3,92,quarter,separate bows or slurred 3 per bow,approx. 88-100 BPM; 2-oct for F/F#
+ABRSM,Grade 7,arpeggio,B minor,3,92,quarter,separate bows or slurred 3 per bow,approx. 88-100 BPM; 2-oct for F/F#
+ABRSM,Grade 7,arpeggio,D minor,3,92,quarter,separate bows or slurred 3 per bow,approx. 88-100 BPM; 2-oct for F/F#
+ABRSM,Grade 8,scale,Ab major,3,112,quarter,"separate bows or slurred 7 to 12 per bow, even notes or long tonic",approx. 108-120 BPM; harmonic and melodic minor; +chromatic/double stops
+ABRSM,Grade 8,scale,C major,3,112,quarter,"separate bows or slurred 7 to 12 per bow, even notes or long tonic",approx. 108-120 BPM; harmonic and melodic minor; +chromatic/double stops
+ABRSM,Grade 8,scale,Db major,3,112,quarter,"separate bows or slurred 7 to 12 per bow, even notes or long tonic",approx. 108-120 BPM; harmonic and melodic minor; +chromatic/double stops
+ABRSM,Grade 8,scale,Eb major,3,112,quarter,"separate bows or slurred 7 to 12 per bow, even notes or long tonic",approx. 108-120 BPM; harmonic and melodic minor; +chromatic/double stops
+ABRSM,Grade 8,scale,E major,3,112,quarter,"separate bows or slurred 7 to 12 per bow, even notes or long tonic",approx. 108-120 BPM; harmonic and melodic minor; +chromatic/double stops
+ABRSM,Grade 8,scale,G# minor,3,112,quarter,"separate bows or slurred 7 to 12 per bow, even notes or long tonic",approx. 108-120 BPM; harmonic and melodic minor; +chromatic/double stops
+ABRSM,Grade 8,scale,C minor,3,112,quarter,"separate bows or slurred 7 to 12 per bow, even notes or long tonic",approx. 108-120 BPM; harmonic and melodic minor; +chromatic/double stops
+ABRSM,Grade 8,scale,C# minor,3,112,quarter,"separate bows or slurred 7 to 12 per bow, even notes or long tonic",approx. 108-120 BPM; harmonic and melodic minor; +chromatic/double stops
+ABRSM,Grade 8,scale,Eb minor,3,112,quarter,"separate bows or slurred 7 to 12 per bow, even notes or long tonic",approx. 108-120 BPM; harmonic and melodic minor; +chromatic/double stops
+ABRSM,Grade 8,scale,E minor,3,112,quarter,"separate bows or slurred 7 to 12 per bow, even notes or long tonic",approx. 108-120 BPM; harmonic and melodic minor; +chromatic/double stops
+ABRSM,Grade 8,arpeggio,Ab major,3,100,quarter,separate bows or slurred 3 per bow,"approx. 96-108 BPM; +dom 7ths (Db, F, Ab, A) and dim 7ths"
+ABRSM,Grade 8,arpeggio,C major,3,100,quarter,separate bows or slurred 3 per bow,"approx. 96-108 BPM; +dom 7ths (Db, F, Ab, A) and dim 7ths"
+ABRSM,Grade 8,arpeggio,Db major,3,100,quarter,separate bows or slurred 3 per bow,"approx. 96-108 BPM; +dom 7ths (Db, F, Ab, A) and dim 7ths"
+ABRSM,Grade 8,arpeggio,Eb major,3,100,quarter,separate bows or slurred 3 per bow,"approx. 96-108 BPM; +dom 7ths (Db, F, Ab, A) and dim 7ths"
+ABRSM,Grade 8,arpeggio,E major,3,100,quarter,separate bows or slurred 3 per bow,"approx. 96-108 BPM; +dom 7ths (Db, F, Ab, A) and dim 7ths"
+ABRSM,Grade 8,arpeggio,G# minor,3,100,quarter,separate bows or slurred 3 per bow,"approx. 96-108 BPM; +dom 7ths (Db, F, Ab, A) and dim 7ths"
+ABRSM,Grade 8,arpeggio,C minor,3,100,quarter,separate bows or slurred 3 per bow,"approx. 96-108 BPM; +dom 7ths (Db, F, Ab, A) and dim 7ths"
+ABRSM,Grade 8,arpeggio,C# minor,3,100,quarter,separate bows or slurred 3 per bow,"approx. 96-108 BPM; +dom 7ths (Db, F, Ab, A) and dim 7ths"
+ABRSM,Grade 8,arpeggio,Eb minor,3,100,quarter,separate bows or slurred 3 per bow,"approx. 96-108 BPM; +dom 7ths (Db, F, Ab, A) and dim 7ths"
+ABRSM,Grade 8,arpeggio,E minor,3,100,quarter,separate bows or slurred 3 per bow,"approx. 96-108 BPM; +dom 7ths (Db, F, Ab, A) and dim 7ths"
+RCM,Preparatory,scale,D major,1,60,quarter,"separate bows, even notes",approx. 60-69 BPM (RCM 2021); 1st pos; memorized
+RCM,Preparatory,scale,A major,1,60,quarter,"separate bows, even notes",approx. 60-69 BPM (RCM 2021); 1st pos; memorized
+RCM,Preparatory,arpeggio,D major,1,60,quarter,"separate bows, even notes",approx. 60-69 BPM; 1st pos; memorized
+RCM,Preparatory,arpeggio,A major,1,60,quarter,"separate bows, even notes",approx. 60-69 BPM; 1st pos; memorized
+RCM,Level 1,scale,C major,1,69,quarter,separate bows or slurred 2 per bow,approx. 69 BPM (RCM 2021); harmonic or melodic minor; memorized
+RCM,Level 1,scale,A minor,1,69,quarter,separate bows or slurred 2 per bow,approx. 69 BPM (RCM 2021); harmonic or melodic minor; memorized
+RCM,Level 1,scale,D minor,1,69,quarter,separate bows or slurred 2 per bow,approx. 69 BPM (RCM 2021); harmonic or melodic minor; memorized
+RCM,Level 1,scale,G major,2,69,quarter,separate bows or slurred 2 per bow,approx. 69 BPM (RCM 2021); 1st pos; memorized
+RCM,Level 1,arpeggio,C major,1,69,quarter,"separate bows, even notes",approx. 69 BPM; memorized
+RCM,Level 1,arpeggio,A minor,1,69,quarter,"separate bows, even notes",approx. 69 BPM; memorized
+RCM,Level 1,arpeggio,D minor,1,69,quarter,"separate bows, even notes",approx. 69 BPM; memorized
+RCM,Level 1,arpeggio,G major,2,69,quarter,"separate bows, even notes",approx. 69 BPM; 1st pos; memorized
+RCM,Level 2,scale,G major,1,72,quarter,separate bows or slurred 2 per bow,approx. 72 BPM (RCM 2021); G major on one string; harmonic or melodic minor
+RCM,Level 2,scale,G minor,1,72,quarter,separate bows or slurred 2 per bow,approx. 72 BPM (RCM 2021); G major on one string; harmonic or melodic minor
+RCM,Level 2,scale,A major,2,72,quarter,separate bows or slurred 2 per bow,approx. 72 BPM; verify exact Level 2 list in RCM 2021
+RCM,Level 2,scale,F major,2,72,quarter,separate bows or slurred 2 per bow,approx. 72 BPM; verify exact Level 2 list in RCM 2021
+RCM,Level 2,arpeggio,A major,2,72,quarter,"separate bows, even notes",approx. 72 BPM; 1-oct for G major (one string) and G minor
+RCM,Level 2,arpeggio,F major,2,72,quarter,"separate bows, even notes",approx. 72 BPM; 1-oct for G major (one string) and G minor
+RCM,Level 3,scale,Bb major,2,80,quarter,separate bows or slurred 2 to 4 per bow,approx. 80 BPM (RCM 2021); harmonic and melodic minor
+RCM,Level 3,scale,C major,2,80,quarter,separate bows or slurred 2 to 4 per bow,approx. 80 BPM (RCM 2021); harmonic and melodic minor
+RCM,Level 3,scale,D major,2,80,quarter,separate bows or slurred 2 to 4 per bow,approx. 80 BPM (RCM 2021); harmonic and melodic minor
+RCM,Level 3,scale,D minor,2,80,quarter,separate bows or slurred 2 to 4 per bow,approx. 80 BPM (RCM 2021); harmonic and melodic minor
+RCM,Level 3,scale,E minor,2,80,quarter,separate bows or slurred 2 to 4 per bow,approx. 80 BPM (RCM 2021); harmonic and melodic minor
+RCM,Level 3,arpeggio,Bb major,2,80,quarter,separate bows or slurred 3 per bow,approx. 80 BPM; memorized
+RCM,Level 3,arpeggio,C major,2,80,quarter,separate bows or slurred 3 per bow,approx. 80 BPM; memorized
+RCM,Level 3,arpeggio,D major,2,80,quarter,separate bows or slurred 3 per bow,approx. 80 BPM; memorized
+RCM,Level 3,arpeggio,D minor,2,80,quarter,separate bows or slurred 3 per bow,approx. 80 BPM; memorized
+RCM,Level 3,arpeggio,E minor,2,80,quarter,separate bows or slurred 3 per bow,approx. 80 BPM; memorized
+RCM,Level 4,scale,Eb major,2,88,quarter,separate bows or slurred 4 per bow,approx. 88 BPM (RCM 2021); harmonic and melodic minor; +1-str/broken 6ths
+RCM,Level 4,scale,E major,2,88,quarter,separate bows or slurred 4 per bow,approx. 88 BPM (RCM 2021); harmonic and melodic minor; +1-str/broken 6ths
+RCM,Level 4,scale,F major,2,88,quarter,separate bows or slurred 4 per bow,approx. 88 BPM (RCM 2021); harmonic and melodic minor; +1-str/broken 6ths
+RCM,Level 4,scale,C minor,2,88,quarter,separate bows or slurred 4 per bow,approx. 88 BPM (RCM 2021); harmonic and melodic minor; +1-str/broken 6ths
+RCM,Level 4,scale,G minor,2,88,quarter,separate bows or slurred 4 per bow,approx. 88 BPM (RCM 2021); harmonic and melodic minor; +1-str/broken 6ths
+RCM,Level 4,arpeggio,Eb major,2,88,quarter,separate bows or slurred 3 per bow,approx. 88 BPM; check exact articulations in RCM 2021
+RCM,Level 4,arpeggio,E major,2,88,quarter,separate bows or slurred 3 per bow,approx. 88 BPM; check exact articulations in RCM 2021
+RCM,Level 4,arpeggio,F major,2,88,quarter,separate bows or slurred 3 per bow,approx. 88 BPM; check exact articulations in RCM 2021
+RCM,Level 4,arpeggio,C minor,2,88,quarter,separate bows or slurred 3 per bow,approx. 88 BPM; check exact articulations in RCM 2021
+RCM,Level 4,arpeggio,G minor,2,88,quarter,separate bows or slurred 3 per bow,approx. 88 BPM; check exact articulations in RCM 2021
+RCM,Level 5,scale,Ab major,2,88,quarter,separate bows or slurred 4 per bow,"approx. 88 BPM (RCM 2021); harmonic and melodic minor; +chromatic (G, A)"
+RCM,Level 5,scale,E major,2,88,quarter,separate bows or slurred 4 per bow,"approx. 88 BPM (RCM 2021); harmonic and melodic minor; +chromatic (G, A)"
+RCM,Level 5,scale,F major,2,88,quarter,separate bows or slurred 4 per bow,"approx. 88 BPM (RCM 2021); harmonic and melodic minor; +chromatic (G, A)"
+RCM,Level 5,scale,G# minor,2,88,quarter,separate bows or slurred 4 per bow,"approx. 88 BPM (RCM 2021); harmonic and melodic minor; +chromatic (G, A)"
+RCM,Level 5,scale,E minor,2,88,quarter,separate bows or slurred 4 per bow,"approx. 88 BPM (RCM 2021); harmonic and melodic minor; +chromatic (G, A)"
+RCM,Level 5,scale,F minor,2,88,quarter,separate bows or slurred 4 per bow,"approx. 88 BPM (RCM 2021); harmonic and melodic minor; +chromatic (G, A)"
+RCM,Level 5,scale,G major,3,76,quarter,separate bows or slurred 4 per bow,approx. 76 BPM (RCM 2021); first 3-oct level; memorized
+RCM,Level 5,arpeggio,Ab major,2,120,eighth,separate bows or slurred 3 per bow,approx. 120 BPM eighth-note pulse; +dom/dim 7ths
+RCM,Level 5,arpeggio,E major,2,120,eighth,separate bows or slurred 3 per bow,approx. 120 BPM eighth-note pulse; +dom/dim 7ths
+RCM,Level 5,arpeggio,F major,2,120,eighth,separate bows or slurred 3 per bow,approx. 120 BPM eighth-note pulse; +dom/dim 7ths
+RCM,Level 5,arpeggio,G# minor,2,120,eighth,separate bows or slurred 3 per bow,approx. 120 BPM eighth-note pulse; +dom/dim 7ths
+RCM,Level 5,arpeggio,E minor,2,120,eighth,separate bows or slurred 3 per bow,approx. 120 BPM eighth-note pulse; +dom/dim 7ths
+RCM,Level 5,arpeggio,F minor,2,120,eighth,separate bows or slurred 3 per bow,approx. 120 BPM eighth-note pulse; +dom/dim 7ths
+RCM,Level 6,scale,B major,2,96,quarter,separate bows or slurred 4 to 8 per bow,"approx. 96 BPM (RCM 2021); harmonic and melodic minor; +chromatic (Bb, C)"
+RCM,Level 6,scale,C major,2,96,quarter,separate bows or slurred 4 to 8 per bow,"approx. 96 BPM (RCM 2021); harmonic and melodic minor; +chromatic (Bb, C)"
+RCM,Level 6,scale,Db major,2,96,quarter,separate bows or slurred 4 to 8 per bow,"approx. 96 BPM (RCM 2021); harmonic and melodic minor; +chromatic (Bb, C)"
+RCM,Level 6,scale,B minor,2,96,quarter,separate bows or slurred 4 to 8 per bow,"approx. 96 BPM (RCM 2021); harmonic and melodic minor; +chromatic (Bb, C)"
+RCM,Level 6,scale,C minor,2,96,quarter,separate bows or slurred 4 to 8 per bow,"approx. 96 BPM (RCM 2021); harmonic and melodic minor; +chromatic (Bb, C)"
+RCM,Level 6,scale,C# minor,2,96,quarter,separate bows or slurred 4 to 8 per bow,"approx. 96 BPM (RCM 2021); harmonic and melodic minor; +chromatic (Bb, C)"
+RCM,Level 6,scale,A major,3,84,quarter,separate bows or slurred 4 to 8 per bow,approx. 84 BPM target; verify exact 3-oct tempo in RCM 2021
+RCM,Level 6,scale,Bb major,3,84,quarter,separate bows or slurred 4 to 8 per bow,approx. 84 BPM target; verify exact 3-oct tempo in RCM 2021
+RCM,Level 6,arpeggio,A major,3,162,eighth,separate bows or slurred 3 per bow,approx. 162 BPM eighth (dotted q = 54); +dom/dim 7ths
+RCM,Level 6,arpeggio,Bb major,3,162,eighth,separate bows or slurred 3 per bow,approx. 162 BPM eighth (dotted q = 54); +dom/dim 7ths
+RCM,Level 7,scale,Eb major,2,104,quarter,separate bows or slurred 4 to 8 per bow,"approx. 104 BPM (RCM 2021); harmonic and melodic minor; +chromatic (D, Eb)"
+RCM,Level 7,scale,E major,2,104,quarter,separate bows or slurred 4 to 8 per bow,"approx. 104 BPM (RCM 2021); harmonic and melodic minor; +chromatic (D, Eb)"
+RCM,Level 7,scale,D minor,2,104,quarter,separate bows or slurred 4 to 8 per bow,"approx. 104 BPM (RCM 2021); harmonic and melodic minor; +chromatic (D, Eb)"
+RCM,Level 7,scale,Eb minor,2,104,quarter,separate bows or slurred 4 to 8 per bow,"approx. 104 BPM (RCM 2021); harmonic and melodic minor; +chromatic (D, Eb)"
+RCM,Level 7,scale,E minor,2,104,quarter,separate bows or slurred 4 to 8 per bow,"approx. 104 BPM (RCM 2021); harmonic and melodic minor; +chromatic (D, Eb)"
+RCM,Level 7,scale,B major,3,92,quarter,separate bows or slurred 4 to 8 per bow,approx. 92 BPM target; verify exact 3-oct tempo in RCM 2021
+RCM,Level 7,scale,C major,3,92,quarter,separate bows or slurred 4 to 8 per bow,approx. 92 BPM target; verify exact 3-oct tempo in RCM 2021
+RCM,Level 7,arpeggio,B major,3,168,eighth,separate bows or slurred 3 per bow,approx. 168 BPM eighth-note pulse; +dom/dim 7ths
+RCM,Level 7,arpeggio,C major,3,168,eighth,separate bows or slurred 3 per bow,approx. 168 BPM eighth-note pulse; +dom/dim 7ths
+RCM,Level 8,scale,F major,2,112,quarter,"separate bows, slurred 8 to 12 per bow, or spiccato",approx. 112 BPM (RCM 2021); harmonic and melodic minor; +chromatic/double stops
+RCM,Level 8,scale,F# major,2,112,quarter,"separate bows, slurred 8 to 12 per bow, or spiccato",approx. 112 BPM (RCM 2021); harmonic and melodic minor; +chromatic/double stops
+RCM,Level 8,scale,F minor,2,112,quarter,"separate bows, slurred 8 to 12 per bow, or spiccato",approx. 112 BPM (RCM 2021); harmonic and melodic minor; +chromatic/double stops
+RCM,Level 8,scale,F# minor,2,112,quarter,"separate bows, slurred 8 to 12 per bow, or spiccato",approx. 112 BPM (RCM 2021); harmonic and melodic minor; +chromatic/double stops
+RCM,Level 8,scale,G minor,2,112,quarter,"separate bows, slurred 8 to 12 per bow, or spiccato",approx. 112 BPM (RCM 2021); harmonic and melodic minor; +chromatic/double stops
+RCM,Level 8,scale,D major,3,100,quarter,"separate bows, slurred 8 to 12 per bow, or spiccato",approx. 100 BPM target; verify exact 3-oct tempo in RCM 2021
+RCM,Level 8,scale,Eb major,3,100,quarter,"separate bows, slurred 8 to 12 per bow, or spiccato",approx. 100 BPM target; verify exact 3-oct tempo in RCM 2021
+RCM,Level 8,arpeggio,D major,3,180,eighth,separate bows or slurred 3 per bow,approx. 180 BPM eighth-note pulse; +dom/dim 7ths
+RCM,Level 8,arpeggio,Eb major,3,180,eighth,separate bows or slurred 3 per bow,approx. 180 BPM eighth-note pulse; +dom/dim 7ths
